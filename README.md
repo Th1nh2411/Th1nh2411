@@ -1,9 +1,13 @@
 # 👋 Hi, I'm Nguyen Duc Thinh
 
 📞 0935098021
+
 📧 [ducthnh2411@gmail.com](mailto:ducthnh2411@gmail.com)
+
 🌐 https://github.com/Th1nh2411
+
 📍 District 7, Ho Chi Minh City
+
 🎂 24/11/2001
 
 ---
@@ -40,6 +44,7 @@ I’m especially interested in **product-driven development** and **project-orie
 * Integrated payment APIs & backend systems
 
 🔹 **702Prime – Commercial Website**
+
 🌐 https://702prime.com
 
 * Built core UI/UX based on Figma
@@ -79,6 +84,7 @@ Bachelor of Engineering *(2019 – 2024)*
 
 ### **Booking Tour Website** *(05/2023 – 06/2023)*
 
+🌐 https://holidate.vercel.app
 * User features: view tours, book, payment, profile management, chat
 * Admin features: manage tours, guides, bookings, feedback, support chat
 
